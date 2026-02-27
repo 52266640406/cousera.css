@@ -1,0 +1,49 @@
+/* Asosiy sozlamalar */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    line-height: 1.6;
+    color: #333;
+}
+
+/* Navigatsiya */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 5%;
+    background: #2c3e50;
+    color: white;
+}
+
+nav ul { display: flex; list-style: none; }
+nav ul li { margin-left: 20px; }
+nav ul li a { color: white; text-decoration: none; transition: 0.3s; }
+nav ul li a:hover { color: #3498db; } /* Hover effekti */
+
+/* Hero bo'limi */
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://via.placeholder.com/1200x600');
+    background-size: cover;
+    color: white;
+}
+
+.cta-btn {
+    padding: 10px 25px;
+    background: #3498db;
+    border: none;
+    color: white;
+    cursor: pointer;
+    transition: transform 0.2s; /* Interaktivlik */
+}
+
+.cta-btn:hover { transform: scale(1.1); background: #2980b9; }
+
+/* Responsive (Mobil moslashuvchanlik) */
+@media (max-width: 768px) {
+    nav { flex-direction: column; }
+    nav ul { padding: 0; margin-top: 10px; }
+    .project-grid { grid-template-columns: 1fr; }
+}
